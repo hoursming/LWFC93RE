@@ -5,14 +5,14 @@
   "notes": [
     "本地服与官服可以共用同一个客户端：在官服模式下由官方启动器完成资源热更与大版本更新，再切回本地服继续本地游玩，不需要准备第二套客户端。",
     "打开官方启动器前会自动移除本地补丁并还原原始文件，回到本地服时自动补回补丁；认出属于本启动器的文件才会清理，官方文件不会被误删。",
-    "检测到游戏客户端仍在运行时会提示先退出游戏，再启动本地服或打开官方启动器。"
+    "共用同一客户端时，检测到游戏客户端或官方启动器仍在运行会提示先退出游戏或关闭官方启动器，再切换模式。"
   ],
   "components": [
     {
       "name": "launcher",
       "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.8/v72.8-launcher.zip",
-      "sha256": "27322696ec8757f626b67e753312a39dc0752a2da468216bff37c76e8c9ea07a",
-      "size": 2393541,
+      "sha256": "b4aa3ee60b0bf90d5a9759fa044e9da5ba1fb5967f2951f886ef8413e133dc76",
+      "size": 2393623,
       "target": "."
     },
     {
@@ -25,7 +25,7 @@
     {
       "name": "server-data",
       "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.8/v72.8-server-data.zip",
-      "sha256": "ef69b1be26734d2e89c17d863ce69e81f0e3eef5038b7ad83998179878095db9",
+      "sha256": "2807d8826d805af3cb346e49837aa31ae33c19aa11b0882038867d95e4e897d8",
       "size": 185,
       "target": "_internal"
     }
