@@ -1,32 +1,31 @@
 {
   "schema": 1,
-  "version": "v72.6",
+  "version": "v72.7",
   "release_date": "2026-12-29",
   "notes": [
-    "启动页新增本地与官方两种模式：本地模式使用本地服务和本地补丁，官方模式只打开用户选择的官方启动器。",
-    "官方启动器负责官方客户端的资源与大版本更新；启动器会检查本地客户端与官方安装目录是否重叠，重叠时停用两个入口。",
-    "「下载游戏」页可在已配置其他路径时继续安装独立内置客户端，完成后自动改为本地模式客户端。",
-    "两套路径分别保存，在线更新不会覆盖官方启动器路径、本地配置、存档或日志。"
+    "即使本地客户端仍在官方安装目录内，官方启动器入口也保持可用，可用于官方更新、资源更新和校验。",
+    "目录重叠时只停用本地服务启动，避免本地补丁写入官方客户端；官方启动器不受此限制。",
+    "官服模式页继续提供独立内置本地客户端的下载和切换入口，隔离后恢复本地模式。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-launcher.zip",
-      "sha256": "ebea254789f798848c16d27de40a8341a8cad7f49014cb17cfd776ca21f48c1c",
-      "size": 2379762,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-launcher.zip",
+      "sha256": "41308f320d67f35f1cebbe3f3c2954f156002b90c530fc03612916bc005753c1",
+      "size": 2379974,
       "target": "."
     },
     {
       "name": "server-core",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-core.zip",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-server-core.zip",
       "sha256": "cd24f8e54690e4b6bc80a425a218bdd4c64984a2afd66d91d911fb714617c1b6",
       "size": 29613609,
       "target": "_internal"
     },
     {
       "name": "server-data",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-data.zip",
-      "sha256": "5681ec27f4f8b48e380717cc6280eda85cceae9b6c4a4df67faba41f6e1d3a86",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-server-data.zip",
+      "sha256": "c7703ff78c6f89f5b2711e178c9218d6d346a8564320befcae9481ef89361831",
       "size": 185,
       "target": "_internal"
     }
