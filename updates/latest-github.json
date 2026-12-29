@@ -1,31 +1,31 @@
 {
   "schema": 1,
-  "version": "v72.8",
+  "version": "v72.9",
   "release_date": "2026-12-29",
   "notes": [
-    "本地服与官服可以共用同一个客户端：在官服模式下由官方启动器完成资源热更与大版本更新，再切回本地服继续本地游玩，不需要准备第二套客户端。",
-    "打开官方启动器前会自动移除本地补丁并还原原始文件，回到本地服时自动补回补丁；认出属于本启动器的文件才会清理，官方文件不会被误删。",
-    "共用同一客户端时，检测到游戏客户端或官方启动器仍在运行会提示先退出游戏或关闭官方启动器，再切换模式。"
+    "本地服与官服可以共用一个客户端：玩本地服用启动器启动本地服，玩官服直接打开官方启动器，不需要两套客户端，也无需删除或还原补丁。",
+    "本地补丁文件不属于官方文件清单，官方启动器的客户端更新与资源热更不会改动它们；官方启动只运行 reverse1999.exe，不加载本地补丁。",
+    "本地服启动时照常同步本地补丁；检测到游戏客户端仍在运行时会提示先退出游戏。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.8/v72.8-launcher.zip",
-      "sha256": "b4aa3ee60b0bf90d5a9759fa044e9da5ba1fb5967f2951f886ef8413e133dc76",
-      "size": 2393623,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.9/v72.9-launcher.zip",
+      "sha256": "2f3bf8c36d118b9b55655332c14dbfc8e0bbaa8038e003cc2e747d3c73945269",
+      "size": 2382297,
       "target": "."
     },
     {
       "name": "server-core",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.8/v72.8-server-core.zip",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.9/v72.9-server-core.zip",
       "sha256": "cd24f8e54690e4b6bc80a425a218bdd4c64984a2afd66d91d911fb714617c1b6",
       "size": 29613609,
       "target": "_internal"
     },
     {
       "name": "server-data",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.8/v72.8-server-data.zip",
-      "sha256": "2807d8826d805af3cb346e49837aa31ae33c19aa11b0882038867d95e4e897d8",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.9/v72.9-server-data.zip",
+      "sha256": "2d780eae7ba4a831ecd4bb3b953c88bf19e09ce90a271f1749a1c75382674d0e",
       "size": 185,
       "target": "_internal"
     }
