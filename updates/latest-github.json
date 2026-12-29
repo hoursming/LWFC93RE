@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "version": "v72.5",
+  "version": "v72.6",
   "release_date": "2026-12-29",
   "notes": [
-    "客户端安装检查现在同时核对版本和基础资源清单，只有主程序的目录不再被判定为完整安装。",
-    "不完整的内置安装可以重新下载完整分卷修复；只有新安装完整校验后才替换旧目录，替换失败会自动恢复原目录。",
-    "旧版本升级后会自动把旧地址迁移到当前地址，并将 AtomGit 放在首选位置、GitHub 保持备用，同时保留额外添加的更新源。",
-    "修复成功后会清理临时残缺目录，不累积额外副本，也不修改存档、配置和日志。"
+    "启动页新增本地与官方两种模式：本地模式使用本地服务和本地补丁，官方模式只打开用户选择的官方启动器。",
+    "官方启动器负责官方客户端的资源与大版本更新；启动器会检查本地客户端与官方安装目录是否重叠，重叠时停用两个入口。",
+    "「下载游戏」页可在已配置其他路径时继续安装独立内置客户端，完成后自动改为本地模式客户端。",
+    "两套路径分别保存，在线更新不会覆盖官方启动器路径、本地配置、存档或日志。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-launcher.zip",
-      "sha256": "dcf15e4ea81ca6ee6a6128de20553502fb1310e67e06ea7581c24de30e25a6d7",
-      "size": 2366692,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-launcher.zip",
+      "sha256": "ebea254789f798848c16d27de40a8341a8cad7f49014cb17cfd776ca21f48c1c",
+      "size": 2379762,
       "target": "."
     },
     {
       "name": "server-core",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-server-core.zip",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-core.zip",
       "sha256": "cd24f8e54690e4b6bc80a425a218bdd4c64984a2afd66d91d911fb714617c1b6",
       "size": 29613609,
       "target": "_internal"
     },
     {
       "name": "server-data",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-server-data.zip",
-      "sha256": "c4b7d47f981f7c34ce338e427aa2bacff9db0c3244f0359b32548081dd8d7b10",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-data.zip",
+      "sha256": "5681ec27f4f8b48e380717cc6280eda85cceae9b6c4a4df67faba41f6e1d3a86",
       "size": 185,
       "target": "_internal"
     }
