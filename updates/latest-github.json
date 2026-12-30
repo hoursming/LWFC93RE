@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "version": "v72.4",
-  "release_date": "2026-12-30",
+  "version": "v72.5",
+  "release_date": "2026-12-31",
   "notes": [
-    "活动补充每日登录奖励：活动期间首次登录可领取 5 枚活动道具，之后每天登录可再领取 1 枚，最多 16 枚。",
-    "修复活动翻格奖励动画重复播放的问题。",
-    "启动器的客户端完整性检查不再要求可选的高清资源清单与中文资源清单。",
-    "修复启动服务后状态文字变长导致界面被遮挡的问题，窄窗口下顶栏自动使用紧凑布局。",
-    "修复从启动器打开官方启动器时提示需要提升权限的问题，现在会由系统正常弹出管理员授权。",
-    "GM 后台页面改用与启动器一致的深色金色外观，并优化内嵌窗口下的布局。"
+    "修复内嵌 GM 后台无法识别玩家在线、下拉为空导致无法发放的问题。",
+    "存档备份的「选择账号」区域在只有一个账号时也会显示。",
+    "启动器主界面与内嵌 GM 后台统一采用 1999 风格：深色暖光颗粒背景、衬线字体、橙色强调，并重绘顶部栏、卡片、按钮和输入框。",
+    "重做下拉框、选中状态、菜单选中标记、滚动条与可下滑动态提示，图标取自游戏客户端资源。",
+    "修复内嵌页面右侧白色滚动条，改为深色细滚动条。",
+    "启动器设置、更新说明、备份命名以及 GM 页面内的编辑、邮件、活动排期、习题课等子窗口改为 1999 浅色纸张风格。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.4/v72.4-launcher.zip",
-      "sha256": "48d2f1375e804f1cfbe765623fe9ce51bb8dfd91f30e0205c22d8d26387a1075",
-      "size": 2972646,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-launcher.zip",
+      "sha256": "37a3f79ebcc8c43272d600648c2118693f130ae946f97cdd88a73704b452aa67",
+      "size": 3024226,
       "target": "."
     },
     {
       "name": "server-core",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.4/v72.4-server-core.zip",
-      "sha256": "f1e1c73ed775f3f30695cd7061a562ebddd6d0b0e6c47edecb19a797e88b0532",
-      "size": 29708111,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-server-core.zip",
+      "sha256": "45333eababb89a83827698bb1fc6c4377455f5bfefe940fa15e42b859008c5f3",
+      "size": 29813518,
       "target": "_internal"
     },
     {
       "name": "server-data",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.4/v72.4-server-data.zip",
-      "sha256": "aff8d466079d1651999d4165f1195525a021a5d3287187f056bd4fe8d34cc6ad",
-      "size": 90358,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.5/v72.5-server-data.zip",
+      "sha256": "03aa1a815184ded7cabe78825be5f30155d6ead55526440dabab9d18deebeb14",
+      "size": 90373,
       "target": "_internal"
     }
   ]
