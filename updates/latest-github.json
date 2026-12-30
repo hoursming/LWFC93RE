@@ -1,9 +1,46 @@
 {
   "schema": 1,
-  "version": "v0.0.0",
-  "release_date": "2026-12-29",
+  "version": "v72.3",
+  "release_date": "2026-12-30",
   "notes": [
-    "仓库当前未提供公开更新。"
+    "启动器新增首次安装流程，读取官方公开下载入口并运行官方安装程序；客户端、资源更新和版本升级继续由官方程序维护。",
+    "本地运行模式与官方更新模式可以共用同一份客户端，切换时不需要预先删除或还原本地补丁。",
+    "更新源保持 AtomGit 优先、GitHub 备用，组件在下载后校验大小与 SHA-256，失败时可按相同哈希切换备用源。",
+    "重新整理数据备份与恢复界面，默认显示最新备份及其进度摘要，并把恢复和另存操作放在所选备份旁。",
+    "诊断页面区分可安全分享的诊断报告与原始日志；问题反馈默认使用脱敏诊断报告。",
+    "修复快速连续操作导致的重复推进和连接中断，并改进本地服务性能、任务与活动进度同步及若干界面显示。",
+    "深眠战斗记录入场首发与替补名单，断线恢复沿用同一份阵容。结算时在同一事务中检查英雄占用，并发冲突会整次回滚，进行中的战斗不允许重置该层。",
+    "深眠重置后周常任务按历史最高星级计算进度。",
+    "修正晶层类增益对没有显式额外行动标记的嵌套额外行动施法的判定。"
   ],
-  "components": []
+  "components": [
+    {
+      "name": "launcher",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.3/v72.3-launcher.zip",
+      "sha256": "17de352fe8c38d3c00dfe116785f65317a731f64b2d853f7b9d968def356efe7",
+      "size": 2969490,
+      "target": "."
+    },
+    {
+      "name": "server-core",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.3/v72.3-server-core.zip",
+      "sha256": "774ce92daaf44590f056ab937e185aa1418ee791dee7ca8c1a45f7b81f92d8f9",
+      "size": 29696195,
+      "target": "_internal"
+    },
+    {
+      "name": "server-data",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.3/v72.3-server-data.zip",
+      "sha256": "ca5f13aa15ca764a07b8768f7c10e26fa2131750e706020c7778cfa871382889",
+      "size": 19294539,
+      "target": "_internal"
+    },
+    {
+      "name": "client-patch",
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.3/v72.3-client-patch.zip",
+      "sha256": "19749e860fe4387b5820a7161acce2987b51807c2bd5678c3b03a96e9b9393e8",
+      "size": 373938,
+      "target": "_internal/client_patch"
+    }
+  ]
 }
