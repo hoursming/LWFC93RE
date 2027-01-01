@@ -1,37 +1,34 @@
 {
   "schema": 1,
-  "version": "v72.6",
-  "release_date": "2027-01-01",
+  "version": "v72.7",
+  "release_date": "2027-01-02",
   "notes": [
-    "同步上游战斗与系统更新，包含大量角色技能判定、状态结算与战斗流程修复。",
-    "修复若干角色与技能问题：灵与肉的最大生命加成、蘑菇种植与薪血治疗、咒语阶次加成、本源创伤、音符与音强合成等。",
-    "修复选敌与目标判定，以及保护人质、全员存活、指定进度关卡等胜利条件。",
-    "深眠战斗开战时记录首发与替补阵容，重连沿用同一份阵容；结算冲突时整次回滚，进行中的战斗不允许重置该层。",
-    "补齐活动、任务与剧情进度：每日登录奖励补发、活动篇章解锁、角色故事任务与红点同步。",
-    "高塔神话书升级与天赋点发放补全；首次六星保底会被持久化记录。",
-    "GM 后台角色编辑器新增羁绊上限与狂想满级设置，并补充中文界面。",
-    "修复敌方通过技能获得特殊牌后不会进入下一轮行动队列的问题。"
+    "修复「湖心追述」等单选复刻池首次征集无响应的问题。未手动选择时沿用界面显示的首位角色，已选角色保持不变。",
+    "恢复肉鸽、钓鱼、深层高塔、围城、探索、关卡记录和月卡补领等功能，修复共鸣布局校验与指挥部奖励条件。",
+    "保留 v72.6 战斗内核和召唤保底、礼包、活动次数等修复，恢复肉鸽触媒和藏品效果，修正教学关发牌、激情、换波及部分技能结算。",
+    "首次迁移时，从同账号的兼容备份或最近 20 份自动快照中尝试补回缺失记录，保留当前进度。没有可用来源时，部分旧数据可能无法找回。",
+    "将第 22 期延长至 2038 年，保留本期成绩和领奖状态。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-launcher.zip",
-      "sha256": "3e1e8ff538b1ced6af054b4f17ab96da3000be3ae1b9b45b01ae23811d038c45",
-      "size": 3028709,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-launcher.zip",
+      "sha256": "973e47e7d0f6b6bf321883425b5646a918c144a5f0d0181bcd83df7ccb399428",
+      "size": 3029473,
       "target": "."
     },
     {
       "name": "server-core",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-core.zip",
-      "sha256": "dbd6519e5162bb00060c28d79eeb92f25900426b852c3ae2c4471d0576e5694e",
-      "size": 26237167,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-server-core.zip",
+      "sha256": "1d293dc27241b8f32c9ad47b1589952b05c241d05e27e8d9504678175cc9e1a2",
+      "size": 29932443,
       "target": "_internal"
     },
     {
       "name": "server-data",
-      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.6/v72.6-server-data.zip",
-      "sha256": "dac06402bd1cf17f0a4c10839c0c757a67963711a7b3d7c8fb8095bad5e1af86",
-      "size": 90364,
+      "url": "https://github.com/hoursming/LWFC93RE/releases/download/v72.7/v72.7-server-data.zip",
+      "sha256": "7ee4fc982f703b0aaa17c516621b59d8d12823cc7a75247ad7056cb49140ef88",
+      "size": 90377,
       "target": "_internal"
     }
   ]
